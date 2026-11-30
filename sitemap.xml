@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for Gejje's Marvella — Official Social Hub
+  Live URL: https://gejjesmarvella.github.io/-social-hub/
+  Single-page static site: index.html is the only indexable page,
+  so this sitemap intentionally lists exactly one URL.
+  Replace the <loc> below with https://gejjesmarvella.com/ if the
+  hub is ever moved to the clinic's custom domain.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://gejjesmarvella.github.io/-social-hub/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
