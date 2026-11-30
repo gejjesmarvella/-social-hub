@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gejjesmarvella.github.io/-social-hub/sitemap.xml
